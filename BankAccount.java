@@ -4,6 +4,7 @@ import java.time.LocalDate;
 public class BankAccount {private int accountNumber;
     private double balance;
     private String customerName;
+    private String gender;
     private String phoneNumber;
     // add account type : enum & dob - customer : LocalDate here
     private AccountType acType;
